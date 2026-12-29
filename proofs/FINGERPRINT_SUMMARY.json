@@ -1,0 +1,974 @@
+{
+  "generated_utc": "2026-12-28T08:42:29.594632Z",
+  "checks": {
+    "01_chart_A01_agentic": {
+      "total_wall_s": 29.306,
+      "status": "Succeeded",
+      "credit_used": 40,
+      "configuration_echo": {
+        "agentic_ocr": "advanced",
+        "chunk_processing": {
+          "ignore_headers_and_footers": false,
+          "target_length": 512,
+          "tokenizer": {
+            "Enum": "Word"
+          }
+        },
+        "detect_checkboxes": false,
+        "detect_pii": false,
+        "enhance_reading_order": false,
+        "error_handling": "Continue",
+        "expires_in": null,
+        "extract_charts": "standard",
+        "extract_colors": false,
+        "extract_file_metadata": false,
+        "extract_links": false,
+        "extract_strikethrough": false,
+        "high_resolution": false,
+        "html_dom": true,
+        "input_file_url": null,
+        "layout_analysis": "smart_layout_detection",
+        "merge_batch_size": 20,
+        "merge_tables": false,
+        "mode": "agentic",
+        "ocr_engine": "UnsiloedBeta",
+        "ocr_strategy": "force_ocr",
+        "page_numbers": null,
+        "page_range": null,
+        "pii_block_severity": "any",
+        "pii_engine": "standard",
+        "segment_analysis": {
+          "Caption": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Footnote": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Formula": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "KeyValuePair": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "cross_check_model_id": "astra",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": true,
+            "handwritten_model_id": "table_model_v1",
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "table_model_v1",
+            "printed_model_id": "table_model_v1",
+            "structured": true,
+            "suppress_ocr_confidence": false,
+            "vlm": null
+          },
+          "ListItem": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Page": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "VLM",
+            "model_id": null,
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "PageFooter": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "PageHeader": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Picture": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "transcribe_text": false,
+            "vlm": null
+          },
+          "SectionHeader": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Table": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "Auto",
+            "model_id": "table_model_agentic",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "Text": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Title": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          }
+        },
+        "segment_filter": "all",
+        "segment_type_naming": "Unsiloed",
+        "segmentation_version": "v3",
+        "validate_segments": [
+          "Table"
+        ],
+        "xml_citation": false
+      },
+      "segment_types": [
+        "Picture"
+      ],
+      "expected_ground_truth_points": 3200,
+      "emitted_xy_points_count": 71,
+      "oversampling_ratio_pct": 2.22,
+      "adapter_py_markers_found": [
+        "processing_time_s",
+        "chart_type",
+        "x_label",
+        "y_label"
+      ],
+      "chart_field_samples": [
+        {
+          "seg_type": "Picture",
+          "key": "chart_data",
+          "sample": "{'chart_title': None, 'chart_type': 'line', 'confidence': None, 'data': {'blue': [{'x': 0, 'y': 28.21}, {'x': 3.28, 'y': 29.55}, {'x': 6.55, 'y': 33.6}, {'x': 9.83, 'y': 39.92}, {'x': 13.76, 'y': 48.93}, {'x': 17.04, 'y': 57.13}, {'x': 20.31, 'y': 63.99}, {'x': 23.59, 'y': 69.37}, {'x': 25.56, 'y': 70.98}, {'x': 28.18, 'y': 70.31}, {'x': 30.8, 'y': 68.3}, {'x': 33.42, 'y': 62.92}, {'x': 37.35, 'y'"
+        }
+      ]
+    },
+    "02_chart_20pt_agentic": {
+      "total_wall_s": 9.577,
+      "status": "Succeeded",
+      "credit_used": 40,
+      "configuration_echo": {
+        "agentic_ocr": "advanced",
+        "chunk_processing": {
+          "ignore_headers_and_footers": false,
+          "target_length": 512,
+          "tokenizer": {
+            "Enum": "Word"
+          }
+        },
+        "detect_checkboxes": false,
+        "detect_pii": false,
+        "enhance_reading_order": false,
+        "error_handling": "Continue",
+        "expires_in": null,
+        "extract_charts": "standard",
+        "extract_colors": false,
+        "extract_file_metadata": false,
+        "extract_links": false,
+        "extract_strikethrough": false,
+        "high_resolution": false,
+        "html_dom": true,
+        "input_file_url": null,
+        "layout_analysis": "smart_layout_detection",
+        "merge_batch_size": 20,
+        "merge_tables": false,
+        "mode": "agentic",
+        "ocr_engine": "UnsiloedBeta",
+        "ocr_strategy": "force_ocr",
+        "page_numbers": null,
+        "page_range": null,
+        "pii_block_severity": "any",
+        "pii_engine": "standard",
+        "segment_analysis": {
+          "Caption": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Footnote": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Formula": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "KeyValuePair": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "cross_check_model_id": "astra",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": true,
+            "handwritten_model_id": "table_model_v1",
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "table_model_v1",
+            "printed_model_id": "table_model_v1",
+            "structured": true,
+            "suppress_ocr_confidence": false,
+            "vlm": null
+          },
+          "ListItem": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Page": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "VLM",
+            "model_id": null,
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "PageFooter": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "PageHeader": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Picture": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "transcribe_text": false,
+            "vlm": null
+          },
+          "SectionHeader": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Table": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "Auto",
+            "model_id": "table_model_agentic",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "Text": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Title": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          }
+        },
+        "segment_filter": "all",
+        "segment_type_naming": "Unsiloed",
+        "segmentation_version": "v3",
+        "validate_segments": [
+          "Table"
+        ],
+        "xml_citation": false
+      },
+      "segment_types": [
+        "PageHeader",
+        "SectionHeader",
+        "Picture",
+        "PageFooter"
+      ],
+      "expected_ground_truth_points": 20,
+      "emitted_xy_points_count": 20,
+      "oversampling_ratio_pct": 100.0,
+      "adapter_py_markers_found": [
+        "processing_time_s",
+        "chart_type",
+        "x_label",
+        "y_label"
+      ],
+      "chart_field_samples": [
+        {
+          "seg_type": "Picture",
+          "key": "chart_data",
+          "sample": "{'chart_title': None, 'chart_type': 'line', 'confidence': None, 'data': {'Alpha Corp': [{'x': 'Q1', 'y': 12}, {'x': 'Q2', 'y': 18}, {'x': 'Q3', 'y': 25}, {'x': 'Q4', 'y': 22}, {'x': 'Q5', 'y': 31}, {'x': 'Q6', 'y': 38}, {'x': 'Q7', 'y': 35}, {'x': 'Q8', 'y': 44}, {'x': 'Q9', 'y': 51}, {'x': 'Q10', 'y': 58}], 'Beta Corp': [{'x': 'Q1', 'y': 28}, {'x': 'Q2', 'y': 26}, {'x': 'Q3', 'y': 24}, {'x': 'Q4'"
+        }
+      ]
+    },
+    "03_excel_accurate": {
+      "total_wall_s": 15.092,
+      "status": "Succeeded",
+      "credit_used": 30,
+      "sheet_title_zero_bbox_match_pipeline_py": true,
+      "cell_references_present_match_pipeline_py": true,
+      "picture_figure_figcaption_match_image_handler_py": true,
+      "image_url_hosts": [],
+      "picture_descriptions": [
+        "The provided bar chart displays revenue data for the first quarter of 2026 (Q1 2026). While the chart lacks a formal title, it measures revenue in thousands of US dollars (USD $K) along the vertical axis, which ranges from 0 to 600. The horizontal axis is categorized by the single time period, Q1 20",
+        "```markdown\n# Warehouse Inventory Flow (Q4 2026)\n\nThe image displays a process flow diagram representing the movement of inventory through a warehouse facility. The flow consists of three sequential stages connected by horizontal lines.\n\n### Process Stages\n*   **Inbound Dock:** The starting point, s"
+      ],
+      "segment_types": [
+        "Title",
+        "Title",
+        "Picture",
+        "Table",
+        "Title",
+        "Title",
+        "Table",
+        "Picture"
+      ]
+    },
+    "pdf_determinism_fast_A_vs_B": {
+      "runA_wall_s": 5.479,
+      "runB_wall_s": 5.241,
+      "embed_identical": false,
+      "embed_sha256_runA": "4dd5df4652336efe311eeca4e84f73228b7e7f4f618759d2a87305f4dd63ff7a",
+      "embed_sha256_runB": "4e51cee30772e248856e5c025e418a5a18f8fb4c6548c5f00e10719d4fa13101",
+      "picture_captions_identical": true,
+      "picture_caption_runA": [
+        ""
+      ],
+      "picture_caption_runB": [
+        ""
+      ],
+      "configuration_echo_runA": {
+        "agentic_ocr": null,
+        "chunk_processing": {
+          "ignore_headers_and_footers": false,
+          "target_length": 512,
+          "tokenizer": {
+            "Enum": "Word"
+          }
+        },
+        "detect_checkboxes": false,
+        "detect_pii": false,
+        "enhance_reading_order": false,
+        "error_handling": "Continue",
+        "expires_in": null,
+        "extract_charts": false,
+        "extract_colors": false,
+        "extract_file_metadata": false,
+        "extract_links": false,
+        "extract_strikethrough": false,
+        "high_resolution": false,
+        "html_dom": true,
+        "input_file_url": null,
+        "layout_analysis": "smart_layout_detection",
+        "merge_batch_size": 20,
+        "merge_tables": false,
+        "mode": "fast",
+        "ocr_engine": "UnsiloedBeta",
+        "ocr_strategy": "force_ocr",
+        "page_numbers": null,
+        "page_range": null,
+        "pii_block_severity": "any",
+        "pii_engine": "standard",
+        "segment_analysis": {
+          "Caption": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Footnote": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Formula": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "KeyValuePair": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "cross_check_model_id": "astra",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "handwritten_model_id": "table_model_v1",
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "table_model_v1",
+            "printed_model_id": "table_model_v1",
+            "structured": true,
+            "suppress_ocr_confidence": false,
+            "vlm": null
+          },
+          "ListItem": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Page": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "VLM",
+            "model_id": null,
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "PageFooter": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "PageHeader": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Picture": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "transcribe_text": false,
+            "vlm": null
+          },
+          "SectionHeader": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Table": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "Auto",
+            "model_id": "table_model_fast",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "Text": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Title": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          }
+        },
+        "segment_filter": "all",
+        "segment_type_naming": "Unsiloed",
+        "segmentation_version": "v1",
+        "validate_segments": [
+          "Table"
+        ],
+        "xml_citation": false
+      },
+      "segment_types_runA": [
+        "SectionHeader",
+        "Text",
+        "Table",
+        "Picture",
+        "Footnote",
+        "Text"
+      ],
+      "diff_line_count": 21,
+      "diff_preview": [
+        "--- runA",
+        "+++ runB",
+        "@@ -7,14 +7,16 @@",
+        " | Asia-Pacific  | 6,830         | 98.1%        | 19.2%            |",
+        " # Warehouse Inventory Flow (Q4 2026)",
+        " ",
+        "+The diagram shows a left-to-right warehouse inventory flow:",
+        "+",
+        " | Stage | Value |",
+        " |---|---:|",
+        " | Inbound Dock | 14,200 units |",
+        " | QA Inspection | 98.4% pass |",
+        " | Fulfillment | 13,972 shipped |",
+        " ",
+        "-The diagram shows the flow from **Inbound Dock** through **QA Inspection** to **Fulfillment**.",
+        "+The three stages are connected in sequence by horizontal lines.",
+        " ",
+        "-**Synthetic Sample Diagram \u00b7 Facility Code WH-402**",
+        "+*Synthetic Sample Diagram \u00b7 Facility Code WH-402*",
+        " [^Figure 1. Quarterly inbound-to-fulfillment workflow metrics at Facility WH-402.]",
+        " Capital expenditures remained within the approved $2.4M annual ceiling. Management expects Q1 2027 volume to stabilize at approximately 31,000 units across all three corridors."
+      ]
+    },
+    "06_pdf_agentic_lite": {
+      "total_wall_s": 5.848,
+      "credit_used": 15,
+      "configuration_echo": {
+        "agentic_ocr": "advanced",
+        "chunk_processing": {
+          "ignore_headers_and_footers": false,
+          "target_length": 512,
+          "tokenizer": {
+            "Enum": "Word"
+          }
+        },
+        "detect_checkboxes": false,
+        "detect_pii": false,
+        "enhance_reading_order": false,
+        "error_handling": "Continue",
+        "expires_in": null,
+        "extract_charts": false,
+        "extract_colors": false,
+        "extract_file_metadata": false,
+        "extract_links": false,
+        "extract_strikethrough": false,
+        "high_resolution": false,
+        "html_dom": true,
+        "input_file_url": null,
+        "layout_analysis": "smart_layout_detection",
+        "merge_batch_size": 20,
+        "merge_tables": false,
+        "mode": "agentic_lite",
+        "ocr_engine": "UnsiloedBeta",
+        "ocr_strategy": "force_ocr",
+        "page_numbers": null,
+        "page_range": null,
+        "pii_block_severity": "any",
+        "pii_engine": "standard",
+        "segment_analysis": {
+          "Caption": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Footnote": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Formula": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "KeyValuePair": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "cross_check_model_id": "astra",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "handwritten_model_id": "kvp_model_lite",
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "kvp_model_lite",
+            "printed_model_id": "kvp_model_lite",
+            "structured": false,
+            "suppress_ocr_confidence": false,
+            "vlm": null
+          },
+          "ListItem": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Page": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "VLM",
+            "model_id": null,
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "PageFooter": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "PageHeader": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Picture": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "transcribe_text": false,
+            "vlm": null
+          },
+          "SectionHeader": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Table": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "Auto",
+            "model_id": "table_model_lite",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "Text": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Title": {
+            "content_source": "OCR",
+            "crop_image": "Auto",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          }
+        },
+        "segment_filter": "all",
+        "segment_type_naming": "Unsiloed",
+        "segmentation_version": "v3",
+        "validate_segments": [],
+        "xml_citation": false
+      },
+      "segment_types": [
+        "SectionHeader",
+        "Text",
+        "Table",
+        "Picture",
+        "Footnote",
+        "Text"
+      ],
+      "picture_captions": [
+        ""
+      ]
+    }
+  },
+  "feature_gates": {
+    "07_chart_A01_advanced_gate": {
+      "http_status": 403,
+      "body": {
+        "error": {
+          "code": "feature_not_enabled",
+          "message": "This organization is not enabled for 'parser.chart_parsing', which this request would use ('extract_charts'). Contact support@unsiloed.ai to enable it.",
+          "details": {
+            "feature": "parser.chart_parsing",
+            "features": [
+              "parser.chart_parsing"
+            ],
+            "parameter": "extract_charts",
+            "parameters": [
+              "extract_charts"
+            ]
+          }
+        }
+      }
+    },
+    "08_data_retention_5m_gate": {
+      "http_status": 403,
+      "body": {
+        "error": {
+          "code": "feature_not_enabled",
+          "message": "This organization is not enabled for 'data_retention', which this request would use ('data_retention'). Contact support@unsiloed.ai to enable it.",
+          "details": {
+            "feature": "data_retention",
+            "features": [
+              "data_retention"
+            ],
+            "parameter": "data_retention",
+            "parameters": [
+              "data_retention"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
