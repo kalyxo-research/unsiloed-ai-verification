@@ -1,0 +1,228 @@
+{
+  "alert_count": 8,
+  "alerts": [
+    {
+      "category": "DOCKER_REPO_VANISHED",
+      "detail": "Disappeared from public API (prev pulls=1393)",
+      "severity": "CRITICAL",
+      "target": "unsiloed/excel-pipeline"
+    },
+    {
+      "category": "DOCKER_REPO_VANISHED",
+      "detail": "Disappeared from public API (prev pulls=5330)",
+      "severity": "CRITICAL",
+      "target": "unsiloed/unsiloed-chart-agent"
+    },
+    {
+      "category": "DOCKER_REPO_VANISHED",
+      "detail": "Disappeared from public API (prev pulls=536)",
+      "severity": "CRITICAL",
+      "target": "unsiloed/unsiloed-html-dom"
+    },
+    {
+      "category": "DOCKER_REPO_VANISHED",
+      "detail": "Disappeared from public API (prev pulls=3579)",
+      "severity": "CRITICAL",
+      "target": "unsiloed/unsiloed-ontology"
+    },
+    {
+      "category": "DOCKER_REPO_VANISHED",
+      "detail": "Disappeared from public API (prev pulls=4954)",
+      "severity": "CRITICAL",
+      "target": "unsiloed/unsiloed-parser-base-slim"
+    },
+    {
+      "category": "DOCKER_REPO_VANISHED",
+      "detail": "Disappeared from public API (prev pulls=220)",
+      "severity": "CRITICAL",
+      "target": "unsiloed/vgt"
+    },
+    {
+      "category": "DOCKER_REPO_VANISHED",
+      "detail": "Disappeared from public API (prev pulls=192)",
+      "severity": "CRITICAL",
+      "target": "unsiloed/vgt-doclaynet-forms"
+    },
+    {
+      "category": "GITHUB_BENCH_CHANGE",
+      "detail": "{'archived': False, 'error': None, 'pushed_at': '2026-05-20T16:18:10Z', 'size': 292, 'status': 200, 'updated_at': '2026-11-18T08:26:31Z'} -> {'status': 0, 'error': '<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>'}",
+      "severity": "CRITICAL",
+      "target": "Unsiloed-AI/unsiloed-olmocr-benchmark"
+    }
+  ],
+  "dns_trust": {
+    "compliance.unsiloed.ai": "NXDOMAIN",
+    "security.unsiloed.ai": "NXDOMAIN",
+    "trust.unsiloed.ai": "NXDOMAIN"
+  },
+  "docker": {
+    "repo_count": 0,
+    "repos": {},
+    "status": 200,
+    "total_pulls": 0
+  },
+  "exit_ip": "149.22.81.198",
+  "github_olmocr": {
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+    "status": 0
+  },
+  "hf_chartparse": {
+    "disabled": false,
+    "error": null,
+    "lastModified": "2026-09-03T10:54:32.000Z",
+    "private": false,
+    "sha": "ba7316eb4c398963163b8f2d21d97142db1d8ce6",
+    "status": 200
+  },
+  "hf_models_count": 0,
+  "is_baseline": false,
+  "sec_form_d": {
+    "status": 200,
+    "total": 0
+  },
+  "ts_utc": "2026-12-29T19:38:50Z",
+  "web": {
+    "airgap_blog": {
+      "bytes": 57274,
+      "canaries_present": [
+        "HIPAA",
+        "MIT",
+        "air-gapped"
+      ],
+      "error": null,
+      "raw_sha256": "0261821df226c091dea1becee4b012a6359c3155760288569cbd456e0682f5a4",
+      "status": 200,
+      "text_sha256": "c3c6e41ddf5a9d17ed7d89c087ba402c02fb4eade84b5283718200a73b6923b6",
+      "url": "https://www.unsiloed.ai/blog/air-gapped-document-parsing-extraction"
+    },
+    "chartparse_blog": {
+      "bytes": 54160,
+      "canaries_present": [
+        "105,989",
+        "MIT"
+      ],
+      "error": null,
+      "raw_sha256": "d070c755ccce0b8cbc9517a2a5acb4f42f58e046d1335f48843d3756c81ad604",
+      "status": 200,
+      "text_sha256": "44590db3e5488453d9ea5a6d84bed6c240150edcc10fb0024fe3225b36f97e57",
+      "url": "https://www.unsiloed.ai/blog/unsiloed-achieves-sota-chart-parsing"
+    },
+    "home": {
+      "bytes": 162879,
+      "canaries_present": [
+        "air-gapped",
+        "dual-stream",
+        "proprietary dual-stream"
+      ],
+      "error": null,
+      "raw_sha256": "6950e421d24ff6b2fac59ce6390c9b616ad083d18f41ee2820aec383f4df11c3",
+      "status": 200,
+      "text_sha256": "f4446d1c80139d39f1a6d3bd9f09f1044cbebad5d11f8f583a9686cc28d42e29",
+      "url": "https://www.unsiloed.ai/"
+    },
+    "mit_decode": {
+      "bytes": 86960,
+      "canaries_present": [
+        "MIT",
+        "Remote collaborator"
+      ],
+      "error": null,
+      "raw_sha256": "cb60c0b358c5dceb107c8f48ab3f4cf9df1748a05aaacd3c1ca2897c4e26ed88",
+      "status": 200,
+      "text_sha256": "c48f618d5662b251af151b514694807c55aba9f433e57ae46c5245b08cefcbdf",
+      "url": "https://decode.mit.edu/team/"
+    },
+    "pricing": {
+      "bytes": 96126,
+      "canaries_present": [
+        "HIPAA",
+        "MIT",
+        "air-gapped"
+      ],
+      "error": null,
+      "raw_sha256": "aa3222c393036fbe675e6fa586c6b803f5c056d28d18be9b7e31ed2a16ae26ac",
+      "status": 200,
+      "text_sha256": "0f8a94539d19db3b7e0241d964674e55a7f0a807b509acc0a2864fa3f581a6e8",
+      "url": "https://www.unsiloed.ai/pricing"
+    },
+    "privacy": {
+      "bytes": 43179,
+      "canaries_present": [
+        "MIT"
+      ],
+      "error": null,
+      "raw_sha256": "868050f208a658c7ae6f4013a51429ca5e39ba69220955611be857a38d1409b2",
+      "status": 200,
+      "text_sha256": "04ea8fc9838d68c59ed33f37ac3270318979d42f5070221b9019d8c3c9e15f4d",
+      "url": "https://www.unsiloed.ai/privacy"
+    },
+    "terms": {
+      "bytes": 63583,
+      "canaries_present": [
+        "HIPAA",
+        "MIT",
+        "non-confidential"
+      ],
+      "error": null,
+      "raw_sha256": "959d019ee8aa335ff95ba4465177b5ecc325a382eee5e0b25455e8fe511ecd92",
+      "status": 200,
+      "text_sha256": "f5f1626afe0cc3665b056c6656b9e858b8e02f3b7da7897a743c76fef30704d7",
+      "url": "https://www.unsiloed.ai/terms"
+    },
+    "vs_extend": {
+      "bytes": 64055,
+      "canaries_present": [
+        "Fortune 150",
+        "MIT",
+        "SOC 2",
+        "air-gapped",
+        "dual-stream",
+        "third-party model providers",
+        "without sending your data"
+      ],
+      "error": null,
+      "raw_sha256": "c8b2d045872a05a0b52589dbdf6d605818607e5a204e3c854214241feb296be1",
+      "status": 200,
+      "text_sha256": "d7d32f5403865083ffe908f3a1ca94c6888fe5dcd6d30305224b6e805a9a59b0",
+      "url": "https://www.unsiloed.ai/blog/unsiloed-ai-vs-extend"
+    },
+    "vs_llamaparse": {
+      "bytes": 94325,
+      "canaries_present": [
+        "$250/mo",
+        "OpenAI, Anthropic, or Google",
+        "air-gapped"
+      ],
+      "error": null,
+      "raw_sha256": "c783cde23cdbae753571889913523c73a86fbd6a88245af4fc965349a0cd7e52",
+      "status": 200,
+      "text_sha256": "d2bdd724169a3a39942767a7821c18b1655684d52fc19a3787b8babcc5abd95e",
+      "url": "https://www.unsiloed.ai/unsiloed-vs-llamaparse"
+    },
+    "vs_reducto": {
+      "bytes": 99492,
+      "canaries_present": [
+        "$250/mo",
+        "105,989",
+        "HIPAA",
+        "air-gapped"
+      ],
+      "error": null,
+      "raw_sha256": "967a26bf11a5d1082d3183913a240bcea4addb794cfae2c1329ea363d8aa63c3",
+      "status": 200,
+      "text_sha256": "d620d144dc85935aed9ddb8da3b6db90ac9366e8b795412e1ff2eb4a03836659",
+      "url": "https://www.unsiloed.ai/unsiloed-vs-reducto"
+    },
+    "yc_adnan": {
+      "bytes": 103588,
+      "canaries_present": [
+        "MIT"
+      ],
+      "error": null,
+      "raw_sha256": "f85cfeae3f6187339f4e1f40f182f7e5cc00b82655a1e8610f268df4e51191aa",
+      "status": 200,
+      "text_sha256": "d18f438f854659f143a1c39d5d462361bea85ad3086aacc9400b2e32e6c2360a",
+      "url": "https://www.ycombinator.com/founders/adnan-abbas"
+    }
+  }
+}
