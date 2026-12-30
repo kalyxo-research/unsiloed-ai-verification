@@ -1,0 +1,1322 @@
+{
+  "test_name": "04_pdf_fast_runA",
+  "endpoint": "/parse",
+  "input_file": "04_benign_report_page.pdf",
+  "input_sha256": "31a3ae14b06f4337e4b71e37a481ce9d2a70974b9a5db965bc877c7e9b48fea5",
+  "form_fields": {
+    "mode": "fast"
+  },
+  "post_response": {
+    "method": "POST",
+    "url": "https://prod.visionapi.unsiloed.ai/parse",
+    "ts_start_utc": "2026-12-30T17:24:16.337609Z",
+    "ts_end_utc": "2026-12-30T17:24:19.132287Z",
+    "elapsed_s": 2.795,
+    "http_status": 200,
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 17:24:19 GMT",
+      "Content-Type": "application/json",
+      "Content-Length": "333",
+      "Connection": "close",
+      "ratelimit-policy": "\"submit\";q=100;w=1",
+      "access-control-expose-headers": "retry-after, zc-usage, ratelimit, ratelimit-policy",
+      "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+      "ratelimit": "\"submit\";r=99;t=1",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+    },
+    "raw_sha256": "3bfda2b65a2758501781da0845fbb6295e5bed4320290f5e336522804cc1e65d",
+    "raw_bytes": 333,
+    "json": {
+      "created_at": "2026-12-30T17:24:18.998900329Z",
+      "credit_used": 5,
+      "data_retention": null,
+      "file_name": "04_benign_report_page.pdf",
+      "job_id": "41bc252f-0369-4287-b6a8-e36cd1c5e8de",
+      "merge_tables": false,
+      "message": "Task created successfully. Use GET /parse/{job_id} to check status.",
+      "pipeline": "v1",
+      "quota_remaining": 1665,
+      "status": "Starting"
+    }
+  },
+  "final_response": {
+    "method": "GET",
+    "url": "https://prod.visionapi.unsiloed.ai/parse/41bc252f-0369-4287-b6a8-e36cd1c5e8de",
+    "ts_start_utc": "2026-12-30T17:24:42.603202Z",
+    "ts_end_utc": "2026-12-30T17:24:43.985671Z",
+    "elapsed_s": 1.382,
+    "http_status": 200,
+    "response_headers": {
+      "Date": "Wed, 30 Dec 2026 17:24:43 GMT",
+      "Content-Type": "application/json",
+      "Content-Length": "23949",
+      "Connection": "close",
+      "ratelimit": "\"read-job\";r=3;t=1, \"read\";r=199;t=1",
+      "vary": "Origin, Access-Control-Request-Method, Access-Control-Request-Headers",
+      "ratelimit-policy": "\"read-job\";q=4;w=1, \"read\";q=200;w=1",
+      "access-control-expose-headers": "ratelimit-policy, zc-usage, ratelimit, retry-after",
+      "Strict-Transport-Security": "max-age=31536000; includeSubDomains"
+    },
+    "raw_sha256": "c2546fb024365920b021b4ecb7db4a7b335a498f0ad3ec12406fc141e08224fd",
+    "raw_bytes": 23949,
+    "json": {
+      "chunks": [
+        {
+          "chunk_id": "83c8c254-efa7-49d0-8c35-ff0b9bb32fba",
+          "chunk_length": 176,
+          "embed": "## Northwind Logistics \u2014 Q4 2026 Operational Summary\nDuring the fourth quarter of 2026, regional distribution throughput increased by 11.4% year over year across three primary fulfillment hubs. Inventory accuracy averaged 98.4% following automated barcode reconciliation at Facility WH-402.\n| Region        | Units Shipped | On-Time Rate | Operating Margin |\n| ------------- | ------------- | ------------ | ---------------- |\n| North America | 13,972        | 97.8%        | 18.4%            |\n| Europe        | 9,415         | 96.2%        | 16.9%            |\n| Asia-Pacific  | 6,830         | 98.1%        | 19.2%            |\n# Warehouse Inventory Flow (Q4 2026)\n\nThe diagram shows a left-to-right warehouse inventory flow:\n\n| Stage | Value |\n|---|---:|\n| Inbound Dock | 14,200 units |\n| QA Inspection | 98.4% pass |\n| Fulfillment | 13,972 shipped |\n\nThe three stages are connected in sequence.\n\n**Footer:** Synthetic Sample Diagram \u00b7 Facility Code WH-402\n[^Figure 1. Quarterly inbound-to-fulfillment workflow metrics at Facility WH-402.]\nCapital expenditures remained within the approved $2.4M annual ceiling. Management expects Q1 2027 volume to stabilize at approximately 31,000 units across all three corridors.",
+          "segments": [
+            {
+              "bbox": {
+                "height": 44.70000076293945,
+                "left": 118.0,
+                "top": 137.5,
+                "width": 928.0999755859375
+              },
+              "confidence": 0.9980000257492065,
+              "content": "Northwind Logistics \u2014 Q4 2026 Operational Summary",
+              "html": "<h2>Northwind Logistics \u2014 Q4 2026 Operational Summary</h2>",
+              "image": null,
+              "markdown": "## Northwind Logistics \u2014 Q4 2026 Operational Summary",
+              "ocr": [
+                {
+                  "bbox": {
+                    "height": 18.9720458984375,
+                    "left": 4.66400146484375,
+                    "top": 14.5279541015625,
+                    "width": 172.83599853515625
+                  },
+                  "confidence": 0.9999997019767761,
+                  "text": "Northwind"
+                },
+                {
+                  "bbox": {
+                    "height": 19.3680419921875,
+                    "left": 192.51202392578125,
+                    "top": 14.1319580078125,
+                    "width": 153.35995483398438
+                  },
+                  "confidence": 0.999871015548706,
+                  "text": "Logistics"
+                },
+                {
+                  "bbox": {
+                    "height": 3.8519287109375,
+                    "left": 357.57196044921875,
+                    "top": 22.1600341796875,
+                    "width": 36.0
+                  },
+                  "confidence": 1.0,
+                  "text": "\u2014"
+                },
+                {
+                  "bbox": {
+                    "height": 26.280029296875,
+                    "left": 405.09197998046875,
+                    "top": 7.219970703125,
+                    "width": 45.61199951171875
+                  },
+                  "confidence": 1.0,
+                  "text": "Q4"
+                },
+                {
+                  "bbox": {
+                    "height": 26.280029296875,
+                    "left": 462.40399169921875,
+                    "top": 7.219970703125,
+                    "width": 77.90399169921875
+                  },
+                  "confidence": 1.0,
+                  "text": "2026"
+                },
+                {
+                  "bbox": {
+                    "height": 19.3680419921875,
+                    "left": 553.0880126953125,
+                    "top": 14.1319580078125,
+                    "width": 195.84002685546875
+                  },
+                  "confidence": 0.9999918937683105,
+                  "text": "Operational"
+                },
+                {
+                  "bbox": {
+                    "height": 18.9720458984375,
+                    "left": 762.6441040039062,
+                    "top": 14.5279541015625,
+                    "width": 162.10809326171875
+                  },
+                  "confidence": 0.9999868869781494,
+                  "text": "Summary"
+                }
+              ],
+              "page_height": 1584.0,
+              "page_number": 1,
+              "page_width": 1224.0,
+              "references": null,
+              "segment_id": "c3eed754-fa84-406d-88bc-bf9b143f8a4e",
+              "segment_type": "SectionHeader"
+            },
+            {
+              "bbox": {
+                "height": 90.9000015258789,
+                "left": 117.5999984741211,
+                "top": 222.10000610351562,
+                "width": 964.0
+              },
+              "confidence": 1.0,
+              "content": "During the fourth quarter of 2026, regional distribution throughput increased by 11.4% year over year across three primary fulfillment hubs. Inventory accuracy averaged 98.4% following automated barcode reconciliation at Facility WH-402.",
+              "html": "During the fourth quarter of 2026, regional distribution throughput increased by 11.4% year over year across three primary fulfillment hubs. Inventory accuracy averaged 98.4% following automated barcode reconciliation at Facility WH-402.",
+              "image": null,
+              "markdown": "During the fourth quarter of 2026, regional distribution throughput increased by 11.4% year over year across three primary fulfillment hubs. Inventory accuracy averaged 98.4% following automated barcode reconciliation at Facility WH-402.",
+              "ocr": [
+                {
+                  "bbox": {
+                    "height": 10.3740234375,
+                    "left": 3.3660049438476562,
+                    "top": 10.525970458984375,
+                    "width": 64.23899841308594
+                  },
+                  "confidence": 0.9999998807907104,
+                  "text": "During"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5419921875,
+                    "left": 73.19100189208984,
+                    "top": 10.358001708984375,
+                    "width": 29.063995361328125
+                  },
+                  "confidence": 1.0,
+                  "text": "the"
+                },
+                {
+                  "bbox": {
+                    "height": 10.3740234375,
+                    "left": 107.98799896240234,
+                    "top": 10.525970458984375,
+                    "width": 57.51899719238281
+                  },
+                  "confidence": 0.9999997615814209,
+                  "text": "fourth"
+                },
+                {
+                  "bbox": {
+                    "height": 10.3740234375,
+                    "left": 171.8070068359375,
+                    "top": 10.525970458984375,
+                    "width": 68.10299682617188
+                  },
+                  "confidence": 0.9999938011169434,
+                  "text": "quarter"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5419921875,
+                    "left": 245.78994750976562,
+                    "top": 10.358001708984375,
+                    "width": 18.8790283203125
+                  },
+                  "confidence": 1.0,
+                  "text": "of"
+                },
+                {
+                  "bbox": {
+                    "height": 2.60400390625,
+                    "left": 269.4149475097656,
+                    "top": 18.295989990234375,
+                    "width": 51.42901611328125
+                  },
+                  "confidence": 1.0,
+                  "text": "2026,"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5,
+                    "left": 327.7949523925781,
+                    "top": 10.399993896484375,
+                    "width": 74.67596435546875
+                  },
+                  "confidence": 0.9999988079071045,
+                  "text": "regional"
+                },
+                {
+                  "bbox": {
+                    "height": 10.3740234375,
+                    "left": 408.7919006347656,
+                    "top": 10.525970458984375,
+                    "width": 108.92706298828125
+                  },
+                  "confidence": 0.9999945163726807,
+                  "text": "distribution"
+                },
+                {
+                  "bbox": {
+                    "height": 10.3740234375,
+                    "left": 523.3890380859375,
+                    "top": 10.525970458984375,
+                    "width": 105.29388427734375
+                  },
+                  "confidence": 0.9999582767486572,
+                  "text": "throughput"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5,
+                    "left": 634.4369506835938,
+                    "top": 10.399993896484375,
+                    "width": 87.94793701171875
+                  },
+                  "confidence": 0.9999908208847046,
+                  "text": "increased"
+                },
+                {
+                  "bbox": {
+                    "height": 10.7730712890625,
+                    "left": 727.5299682617188,
+                    "top": 10.651947021484375,
+                    "width": 22.553955078125
+                  },
+                  "confidence": 1.0,
+                  "text": "by"
+                },
+                {
+                  "bbox": {
+                    "height": 2.60400390625,
+                    "left": 756.1739501953125,
+                    "top": 18.295989990234375,
+                    "width": 50.2109375
+                  },
+                  "confidence": 1.0,
+                  "text": "11.4%"
+                },
+                {
+                  "bbox": {
+                    "height": 10.248046875,
+                    "left": 812.3909912109375,
+                    "top": 10.651947021484375,
+                    "width": 39.69000244140625
+                  },
+                  "confidence": 0.9999998807907104,
+                  "text": "year"
+                },
+                {
+                  "bbox": {
+                    "height": 10.248046875,
+                    "left": 857.9610595703125,
+                    "top": 10.651947021484375,
+                    "width": 39.64801025390625
+                  },
+                  "confidence": 0.9999991655349731,
+                  "text": "over"
+                },
+                {
+                  "bbox": {
+                    "height": 10.248046875,
+                    "left": 902.6071166992188,
+                    "top": 10.651947021484375,
+                    "width": 39.69000244140625
+                  },
+                  "confidence": 0.9999990463256836,
+                  "text": "year"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5,
+                    "left": 3.2190017700195312,
+                    "top": 41.899993896484375,
+                    "width": 56.55299377441406
+                  },
+                  "confidence": 0.9997360110282898,
+                  "text": "across"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5,
+                    "left": 65.73600006103516,
+                    "top": 41.899993896484375,
+                    "width": 47.79600524902344
+                  },
+                  "confidence": 0.999998927116394,
+                  "text": "three"
+                },
+                {
+                  "bbox": {
+                    "height": 10.248046875,
+                    "left": 119.34900665283203,
+                    "top": 42.151947021484375,
+                    "width": 74.65499877929688
+                  },
+                  "confidence": 0.9999920129776001,
+                  "text": "primary"
+                },
+                {
+                  "bbox": {
+                    "height": 10.3740234375,
+                    "left": 199.00198364257812,
+                    "top": 42.025970458984375,
+                    "width": 97.62899780273438
+                  },
+                  "confidence": 0.9999798536300659,
+                  "text": "fulfillment"
+                },
+                {
+                  "bbox": {
+                    "height": 2.60400390625,
+                    "left": 302.0069885253906,
+                    "top": 49.795989990234375,
+                    "width": 49.3289794921875
+                  },
+                  "confidence": 0.9999921321868896,
+                  "text": "hubs."
+                },
+                {
+                  "bbox": {
+                    "height": 10.248046875,
+                    "left": 358.6019592285156,
+                    "top": 42.151947021484375,
+                    "width": 90.48895263671875
+                  },
+                  "confidence": 0.9999994039535522,
+                  "text": "Inventory"
+                },
+                {
+                  "bbox": {
+                    "height": 10.248046875,
+                    "left": 454.6559143066406,
+                    "top": 42.151947021484375,
+                    "width": 80.21990966796875
+                  },
+                  "confidence": 0.9999964237213135,
+                  "text": "accuracy"
+                },
+                {
+                  "bbox": {
+                    "height": 10.248046875,
+                    "left": 540.4408569335938,
+                    "top": 42.151947021484375,
+                    "width": 82.1099853515625
+                  },
+                  "confidence": 0.9999995231628418,
+                  "text": "averaged"
+                },
+                {
+                  "bbox": {
+                    "height": 2.79296875,
+                    "left": 628.703857421875,
+                    "top": 49.795989990234375,
+                    "width": 57.0570068359375
+                  },
+                  "confidence": 1.0,
+                  "text": "98.4%"
+                },
+                {
+                  "bbox": {
+                    "height": 10.248046875,
+                    "left": 692.186767578125,
+                    "top": 42.151947021484375,
+                    "width": 85.51202392578125
+                  },
+                  "confidence": 0.9999994039535522,
+                  "text": "following"
+                },
+                {
+                  "bbox": {
+                    "height": 10.3740234375,
+                    "left": 783.9778442382812,
+                    "top": 42.025970458984375,
+                    "width": 98.6370849609375
+                  },
+                  "confidence": 0.9999611377716064,
+                  "text": "automated"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5,
+                    "left": 887.7598876953125,
+                    "top": 41.899993896484375,
+                    "width": 73.689208984375
+                  },
+                  "confidence": 0.9999897480010986,
+                  "text": "barcode"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5,
+                    "left": 3.029998779296875,
+                    "top": 73.39999389648438,
+                    "width": 126.31501007080078
+                  },
+                  "confidence": 0.9999958276748657,
+                  "text": "reconciliation"
+                },
+                {
+                  "bbox": {
+                    "height": 10.73095703125,
+                    "left": 135.7080078125,
+                    "top": 73.35800170898438,
+                    "width": 16.737014770507812
+                  },
+                  "confidence": 1.0,
+                  "text": "at"
+                },
+                {
+                  "bbox": {
+                    "height": 10.248046875,
+                    "left": 158.63998413085938,
+                    "top": 73.65194702148438,
+                    "width": 67.9560546875
+                  },
+                  "confidence": 0.9999909400939941,
+                  "text": "Facility"
+                },
+                {
+                  "bbox": {
+                    "height": 18.47998046875,
+                    "left": 231.32098388671875,
+                    "top": 69.13705444335938,
+                    "width": 86.14199829101562
+                  },
+                  "confidence": 0.9999964237213135,
+                  "text": "WH-402."
+                }
+              ],
+              "page_height": 1584.0,
+              "page_number": 1,
+              "page_width": 1224.0,
+              "references": null,
+              "segment_id": "39ef2d04-af89-4f46-9e95-a28129a625d7",
+              "segment_type": "Text"
+            },
+            {
+              "bbox": {
+                "height": 199.0,
+                "left": 117.4000015258789,
+                "top": 333.0,
+                "width": 989.0
+              },
+              "confidence": 0.9937000274658203,
+              "content": "Region Units Shipped Rate Operating Margin\nOn-Time\nNorth America\n13,972 97.8% 18.4%\nEurope\n9,415 96.2% 16.9%\nAsia-Pacific\n6,830 98.1% 19.2%",
+              "html": "<table><tr><td>Region</td><td>Units Shipped</td><td>On-Time Rate</td><td>Operating Margin</td></tr><tr><td>North America</td><td>13,972</td><td>97.8%</td><td>18.4%</td></tr><tr><td>Europe</td><td>9,415</td><td>96.2%</td><td>16.9%</td></tr><tr><td>Asia-Pacific</td><td>6,830</td><td>98.1%</td><td>19.2%</td></tr></table>",
+              "image": null,
+              "markdown": "| Region        | Units Shipped | On-Time Rate | Operating Margin |\n| ------------- | ------------- | ------------ | ---------------- |\n| North America | 13,972        | 97.8%        | 18.4%            |\n| Europe        | 9,415         | 96.2%        | 16.9%            |\n| Asia-Pacific  | 6,830         | 98.1%        | 19.2%            |",
+              "ocr": [
+                {
+                  "bbox": {
+                    "height": 10.2166748046875,
+                    "left": 20.48627471923828,
+                    "top": 22.7833251953125,
+                    "width": 61.67628479003906
+                  },
+                  "confidence": null,
+                  "text": "Region"
+                },
+                {
+                  "bbox": {
+                    "height": 10.2166748046875,
+                    "left": 248.42041015625,
+                    "top": 22.7833251953125,
+                    "width": 45.193267822265625
+                  },
+                  "confidence": null,
+                  "text": "Units"
+                },
+                {
+                  "bbox": {
+                    "height": 10.2166748046875,
+                    "left": 300.4877624511719,
+                    "top": 22.7833251953125,
+                    "width": 73.00692749023438
+                  },
+                  "confidence": null,
+                  "text": "Shipped"
+                },
+                {
+                  "bbox": {
+                    "height": 2.6966552734375,
+                    "left": 486.8384704589844,
+                    "top": 26.67626953125,
+                    "width": 75.15185546875
+                  },
+                  "confidence": null,
+                  "text": "On-Time"
+                },
+                {
+                  "bbox": {
+                    "height": 10.2166748046875,
+                    "left": 569.3580932617188,
+                    "top": 22.7833251953125,
+                    "width": 39.068603515625
+                  },
+                  "confidence": null,
+                  "text": "Rate"
+                },
+                {
+                  "bbox": {
+                    "height": 10.2166748046875,
+                    "left": 718.9868774414062,
+                    "top": 22.7833251953125,
+                    "width": 87.65423583984375
+                  },
+                  "confidence": null,
+                  "text": "Operating"
+                },
+                {
+                  "bbox": {
+                    "height": 10.2166748046875,
+                    "left": 814.477783203125,
+                    "top": 22.7833251953125,
+                    "width": 59.609375
+                  },
+                  "confidence": null,
+                  "text": "Margin"
+                },
+                {
+                  "bbox": {
+                    "height": 10.2166748046875,
+                    "left": 20.543235778808594,
+                    "top": 70.7833251953125,
+                    "width": 43.698974609375
+                  },
+                  "confidence": null,
+                  "text": "North"
+                },
+                {
+                  "bbox": {
+                    "height": 10.2166748046875,
+                    "left": 69.76464080810547,
+                    "top": 70.7833251953125,
+                    "width": 68.84487915039062
+                  },
+                  "confidence": null,
+                  "text": "America"
+                },
+                {
+                  "bbox": {
+                    "height": 1.91796875,
+                    "left": 249.123046875,
+                    "top": 79.08203125,
+                    "width": 55.00335693359375
+                  },
+                  "confidence": null,
+                  "text": "13,972"
+                },
+                {
+                  "bbox": {
+                    "height": 1.91796875,
+                    "left": 486.8194885253906,
+                    "top": 79.08203125,
+                    "width": 51.88604736328125
+                  },
+                  "confidence": null,
+                  "text": "97.8%"
+                },
+                {
+                  "bbox": {
+                    "height": 1.91796875,
+                    "left": 720.2401733398438,
+                    "top": 79.08203125,
+                    "width": 50.61376953125
+                  },
+                  "confidence": null,
+                  "text": "18.4%"
+                },
+                {
+                  "bbox": {
+                    "height": 10.0076904296875,
+                    "left": 20.60021209716797,
+                    "top": 118.9923095703125,
+                    "width": 58.95355224609375
+                  },
+                  "confidence": null,
+                  "text": "Europe"
+                },
+                {
+                  "bbox": {
+                    "height": 1.91796875,
+                    "left": 247.8507080078125,
+                    "top": 127.08203125,
+                    "width": 45.961212158203125
+                  },
+                  "confidence": null,
+                  "text": "9,415"
+                },
+                {
+                  "bbox": {
+                    "height": 1.91796875,
+                    "left": 486.8194885253906,
+                    "top": 127.08203125,
+                    "width": 51.88604736328125
+                  },
+                  "confidence": null,
+                  "text": "96.2%"
+                },
+                {
+                  "bbox": {
+                    "height": 1.91796875,
+                    "left": 720.2401733398438,
+                    "top": 127.08203125,
+                    "width": 50.61376953125
+                  },
+                  "confidence": null,
+                  "text": "16.9%"
+                },
+                {
+                  "bbox": {
+                    "height": 1.7470703125,
+                    "left": 19.099998474121094,
+                    "top": 171.1700439453125,
+                    "width": 99.02569580078125
+                  },
+                  "confidence": null,
+                  "text": "Asia-Pacific"
+                },
+                {
+                  "bbox": {
+                    "height": 2.1268310546875,
+                    "left": 247.77474975585938,
+                    "top": 175.08203125,
+                    "width": 45.88525390625
+                  },
+                  "confidence": null,
+                  "text": "6,830"
+                },
+                {
+                  "bbox": {
+                    "height": 1.91796875,
+                    "left": 486.8194885253906,
+                    "top": 175.08203125,
+                    "width": 51.88604736328125
+                  },
+                  "confidence": null,
+                  "text": "98.1%"
+                },
+                {
+                  "bbox": {
+                    "height": 1.91796875,
+                    "left": 720.2401733398438,
+                    "top": 175.08203125,
+                    "width": 50.61376953125
+                  },
+                  "confidence": null,
+                  "text": "19.2%"
+                }
+              ],
+              "page_height": 1584.0,
+              "page_number": 1,
+              "page_width": 1224.0,
+              "references": null,
+              "segment_id": "8d45918c-c31c-406c-a4dd-a72ddc555c8c",
+              "segment_type": "Table"
+            },
+            {
+              "bbox": {
+                "height": 294.29998779296875,
+                "left": 282.3999938964844,
+                "top": 571.7000122070312,
+                "width": 660.5999755859375
+              },
+              "confidence": 0.9976000189781189,
+              "html": "<h1>Warehouse Inventory Flow (Q4 2026)</h1>\n<p>The diagram shows a left-to-right warehouse inventory flow:</p>\n<table>\n<thead>\n<tr>\n<th>Stage</th>\n<th align=\"right\">Value</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Inbound Dock</td>\n<td align=\"right\">14,200 units</td>\n</tr>\n<tr>\n<td>QA Inspection</td>\n<td align=\"right\">98.4% pass</td>\n</tr>\n<tr>\n<td>Fulfillment</td>\n<td align=\"right\">13,972 shipped</td>\n</tr>\n</tbody>\n</table>\n<p>The three stages are connected in sequence.</p>\n<p><strong>Footer:</strong> Synthetic Sample Diagram \u00b7 Facility Code WH-402</p>",
+              "image": null,
+              "markdown": "# Warehouse Inventory Flow (Q4 2026)\n\nThe diagram shows a left-to-right warehouse inventory flow:\n\n| Stage | Value |\n|---|---:|\n| Inbound Dock | 14,200 units |\n| QA Inspection | 98.4% pass |\n| Fulfillment | 13,972 shipped |\n\nThe three stages are connected in sequence.\n\n**Footer:** Synthetic Sample Diagram \u00b7 Facility Code WH-402",
+              "ocr": [],
+              "page_height": 1584.0,
+              "page_number": 1,
+              "page_width": 1224.0,
+              "references": null,
+              "segment_id": "a251c7d2-9fcc-4815-81eb-9edb7348fde6",
+              "segment_type": "Picture"
+            },
+            {
+              "bbox": {
+                "height": 22.600000381469727,
+                "left": 307.6000061035156,
+                "top": 893.9000244140625,
+                "width": 608.2999877929688
+              },
+              "confidence": 0.9804999828338623,
+              "content": "Figure 1. Quarterly inbound-to-fulfillment workflow metrics at Facility WH-402.",
+              "html": "<span class=\"footnote\">Figure 1. Quarterly inbound-to-fulfillment workflow metrics at Facility WH-402.</span>",
+              "image": null,
+              "markdown": "[^Figure 1. Quarterly inbound-to-fulfillment workflow metrics at Facility WH-402.]",
+              "ocr": [
+                {
+                  "bbox": {
+                    "height": 8.3955078125,
+                    "left": 3.63720703125,
+                    "top": 8.2044677734375,
+                    "width": 47.7088623046875
+                  },
+                  "confidence": 1.0,
+                  "text": "Figure"
+                },
+                {
+                  "bbox": {
+                    "height": 2.10736083984375,
+                    "left": 56.8797607421875,
+                    "top": 14.49261474609375,
+                    "width": 9.664825439453125
+                  },
+                  "confidence": 1.0,
+                  "text": "1."
+                },
+                {
+                  "bbox": {
+                    "height": 8.2935791015625,
+                    "left": 72.43746948242188,
+                    "top": 8.306396484375,
+                    "width": 71.80926513671875
+                  },
+                  "confidence": 0.9999988079071045,
+                  "text": "Quarterly"
+                },
+                {
+                  "bbox": {
+                    "height": 1.3765869140625,
+                    "left": 148.45123291015625,
+                    "top": 11.36553955078125,
+                    "width": 169.94131469726562
+                  },
+                  "confidence": 0.9999927878379822,
+                  "text": "inbound-to-fulfillment"
+                },
+                {
+                  "bbox": {
+                    "height": 8.2935791015625,
+                    "left": 322.6824645996094,
+                    "top": 8.306396484375,
+                    "width": 70.10546875
+                  },
+                  "confidence": 0.9999383687973022,
+                  "text": "workflow"
+                },
+                {
+                  "bbox": {
+                    "height": 8.49749755859375,
+                    "left": 397.1133728027344,
+                    "top": 8.10247802734375,
+                    "width": 54.9483642578125
+                  },
+                  "confidence": 0.9998230338096619,
+                  "text": "metrics"
+                },
+                {
+                  "bbox": {
+                    "height": 8.6844482421875,
+                    "left": 457.4548645019531,
+                    "top": 8.0684814453125,
+                    "width": 13.56048583984375
+                  },
+                  "confidence": 1.0,
+                  "text": "at"
+                },
+                {
+                  "bbox": {
+                    "height": 8.2935791015625,
+                    "left": 476.0360412597656,
+                    "top": 8.306396484375,
+                    "width": 55.05377197265625
+                  },
+                  "confidence": 0.9999942779541016,
+                  "text": "Facility"
+                },
+                {
+                  "bbox": {
+                    "height": 14.95562744140625,
+                    "left": 534.92041015625,
+                    "top": 4.6524658203125,
+                    "width": 69.77886962890625
+                  },
+                  "confidence": 0.9999955296516418,
+                  "text": "WH-402."
+                }
+              ],
+              "page_height": 1584.0,
+              "page_number": 1,
+              "page_width": 1224.0,
+              "references": null,
+              "segment_id": "88c83d62-8154-4fbb-bb53-c7ab677262a8",
+              "segment_type": "Footnote"
+            },
+            {
+              "bbox": {
+                "height": 60.400001525878906,
+                "left": 117.0999984741211,
+                "top": 943.7000122070312,
+                "width": 972.0999755859375
+              },
+              "confidence": 0.9994999766349792,
+              "content": "Capital expenditures remained within the approved $2.4M annual ceiling. Management expects Q1 2027 volume to stabilize at approximately 31,000 units across all three corridors.",
+              "html": "Capital expenditures remained within the approved $2.4M annual ceiling. Management expects Q1 2027 volume to stabilize at approximately 31,000 units across all three corridors.",
+              "image": null,
+              "markdown": "Capital expenditures remained within the approved $2.4M annual ceiling. Management expects Q1 2027 volume to stabilize at approximately 31,000 units across all three corridors.",
+              "ocr": [
+                {
+                  "bbox": {
+                    "height": 10.5419921875,
+                    "left": 3.697998046875,
+                    "top": 10.25799560546875,
+                    "width": 64.65900421142578
+                  },
+                  "confidence": 0.9999306201934814,
+                  "text": "Capital"
+                },
+                {
+                  "bbox": {
+                    "height": 10.24798583984375,
+                    "left": 74.6780014038086,
+                    "top": 10.552001953125,
+                    "width": 119.04902648925781
+                  },
+                  "confidence": 0.9999746084213257,
+                  "text": "expenditures"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5,
+                    "left": 200.19497680664062,
+                    "top": 10.29998779296875,
+                    "width": 87.63299560546875
+                  },
+                  "confidence": 0.9999997615814209,
+                  "text": "remained"
+                },
+                {
+                  "bbox": {
+                    "height": 10.24798583984375,
+                    "left": 293.09893798828125,
+                    "top": 10.552001953125,
+                    "width": 59.135986328125
+                  },
+                  "confidence": 0.9999998807907104,
+                  "text": "within"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5419921875,
+                    "left": 357.9049072265625,
+                    "top": 10.25799560546875,
+                    "width": 29.063995361328125
+                  },
+                  "confidence": 1.0,
+                  "text": "the"
+                },
+                {
+                  "bbox": {
+                    "height": 10.24798583984375,
+                    "left": 393.26885986328125,
+                    "top": 10.552001953125,
+                    "width": 86.01596069335938
+                  },
+                  "confidence": 0.9999799728393555,
+                  "text": "approved"
+                },
+                {
+                  "bbox": {
+                    "height": 2.60400390625,
+                    "left": 486.1728210449219,
+                    "top": 18.19598388671875,
+                    "width": 58.926025390625
+                  },
+                  "confidence": 1.0,
+                  "text": "$2.4M"
+                },
+                {
+                  "bbox": {
+                    "height": 10.3740234375,
+                    "left": 551.923828125,
+                    "top": 10.42596435546875,
+                    "width": 62.64300537109375
+                  },
+                  "confidence": 0.9999880790710449,
+                  "text": "annual"
+                },
+                {
+                  "bbox": {
+                    "height": 2.60400390625,
+                    "left": 620.8878173828125,
+                    "top": 18.19598388671875,
+                    "width": 64.5540771484375
+                  },
+                  "confidence": 0.9999995231628418,
+                  "text": "ceiling."
+                },
+                {
+                  "bbox": {
+                    "height": 10.5419921875,
+                    "left": 692.371826171875,
+                    "top": 10.25799560546875,
+                    "width": 121.3380126953125
+                  },
+                  "confidence": 0.9999995231628418,
+                  "text": "Management"
+                },
+                {
+                  "bbox": {
+                    "height": 10.24798583984375,
+                    "left": 819.7578735351562,
+                    "top": 10.552001953125,
+                    "width": 67.20025634765625
+                  },
+                  "confidence": 0.9999105930328369,
+                  "text": "expects"
+                },
+                {
+                  "bbox": {
+                    "height": 11.50799560546875,
+                    "left": 893.6151123046875,
+                    "top": 9.2919921875,
+                    "width": 23.10009765625
+                  },
+                  "confidence": 0.9999983310699463,
+                  "text": "Q1"
+                },
+                {
+                  "bbox": {
+                    "height": 11.1719970703125,
+                    "left": 923.6241455078125,
+                    "top": 9.62799072265625,
+                    "width": 45.717041015625
+                  },
+                  "confidence": 1.0,
+                  "text": "2027"
+                },
+                {
+                  "bbox": {
+                    "height": 10.24798583984375,
+                    "left": 2.7320022583007812,
+                    "top": 42.052001953125,
+                    "width": 68.18699645996094
+                  },
+                  "confidence": 0.999737560749054,
+                  "text": "volume"
+                },
+                {
+                  "bbox": {
+                    "height": 10.73101806640625,
+                    "left": 76.52600860595703,
+                    "top": 41.75799560546875,
+                    "width": 17.7030029296875
+                  },
+                  "confidence": 1.0,
+                  "text": "to"
+                },
+                {
+                  "bbox": {
+                    "height": 10.24798583984375,
+                    "left": 100.78099822998047,
+                    "top": 42.052001953125,
+                    "width": 75.17997741699219
+                  },
+                  "confidence": 0.9999996423721313,
+                  "text": "stabilize"
+                },
+                {
+                  "bbox": {
+                    "height": 10.73101806640625,
+                    "left": 182.260986328125,
+                    "top": 41.75799560546875,
+                    "width": 16.73699951171875
+                  },
+                  "confidence": 1.0,
+                  "text": "at"
+                },
+                {
+                  "bbox": {
+                    "height": 10.24798583984375,
+                    "left": 205.12997436523438,
+                    "top": 42.052001953125,
+                    "width": 133.4339599609375
+                  },
+                  "confidence": 0.9999970197677612,
+                  "text": "approximately"
+                },
+                {
+                  "bbox": {
+                    "height": 2.60400390625,
+                    "left": 343.9609375,
+                    "top": 49.69598388671875,
+                    "width": 63.147003173828125
+                  },
+                  "confidence": 1.0,
+                  "text": "31,000"
+                },
+                {
+                  "bbox": {
+                    "height": 10.3740234375,
+                    "left": 413.5759582519531,
+                    "top": 41.92596435546875,
+                    "width": 45.77996826171875
+                  },
+                  "confidence": 0.9999864101409912,
+                  "text": "units"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5,
+                    "left": 466.0129089355469,
+                    "top": 41.79998779296875,
+                    "width": 56.552978515625
+                  },
+                  "confidence": 0.9999998807907104,
+                  "text": "across"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5419921875,
+                    "left": 529.222900390625,
+                    "top": 41.75799560546875,
+                    "width": 21.23101806640625
+                  },
+                  "confidence": 1.0,
+                  "text": "all"
+                },
+                {
+                  "bbox": {
+                    "height": 10.5,
+                    "left": 556.1658935546875,
+                    "top": 41.79998779296875,
+                    "width": 47.7960205078125
+                  },
+                  "confidence": 0.999992847442627,
+                  "text": "three"
+                },
+                {
+                  "bbox": {
+                    "height": 2.60400390625,
+                    "left": 610.1778564453125,
+                    "top": 49.69598388671875,
+                    "width": 88.72509765625
+                  },
+                  "confidence": 0.9999987483024597,
+                  "text": "corridors."
+                }
+              ],
+              "page_height": 1584.0,
+              "page_number": 1,
+              "page_width": 1224.0,
+              "references": null,
+              "segment_id": "edfbbeb0-a130-4a48-8927-8afcd7e8bf3a",
+              "segment_type": "Text"
+            }
+          ]
+        }
+      ],
+      "configuration": {
+        "agentic_ocr": null,
+        "chunk_processing": {
+          "ignore_headers_and_footers": false,
+          "target_length": 512,
+          "tokenizer": {
+            "Enum": "Word"
+          }
+        },
+        "detect_checkboxes": false,
+        "detect_pii": false,
+        "enhance_reading_order": false,
+        "error_handling": "Continue",
+        "expires_in": null,
+        "extract_charts": false,
+        "extract_colors": false,
+        "extract_file_metadata": false,
+        "extract_links": false,
+        "extract_strikethrough": false,
+        "high_resolution": false,
+        "html_dom": true,
+        "input_file_url": null,
+        "layout_analysis": "smart_layout_detection",
+        "merge_batch_size": 20,
+        "merge_tables": false,
+        "mode": "fast",
+        "ocr_engine": "UnsiloedBeta",
+        "ocr_strategy": "force_ocr",
+        "page_numbers": null,
+        "page_range": null,
+        "pii_block_severity": "any",
+        "pii_engine": "standard",
+        "segment_analysis": {
+          "Caption": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Footnote": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Formula": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "KeyValuePair": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "cross_check_model_id": "astra",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "handwritten_model_id": "table_model_v1",
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "table_model_v1",
+            "printed_model_id": "table_model_v1",
+            "structured": true,
+            "suppress_ocr_confidence": false,
+            "vlm": null
+          },
+          "ListItem": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Page": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "VLM",
+            "model_id": null,
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "PageFooter": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "PageHeader": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Picture": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "VLM",
+            "model_id": "luna",
+            "transcribe_text": false,
+            "vlm": null
+          },
+          "SectionHeader": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Table": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "VLM",
+            "markdown": "Auto",
+            "model_id": "table_model_fast",
+            "use_table_ocr": false,
+            "vlm": null
+          },
+          "Text": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          },
+          "Title": {
+            "content_source": "OCR",
+            "crop_image": "All",
+            "embed_sources": [
+              "Markdown"
+            ],
+            "extended_context": false,
+            "html": "Auto",
+            "markdown": "Auto",
+            "vlm": null
+          }
+        },
+        "segment_filter": "all",
+        "segment_type_naming": "Unsiloed",
+        "segmentation_version": "v1",
+        "validate_segments": [
+          "Table"
+        ],
+        "xml_citation": false
+      },
+      "created_at": "2026-12-30T17:24:18.998900Z",
+      "credit_used": 5,
+      "file_name": "04_benign_report_page.pdf",
+      "file_type": "application/pdf",
+      "file_url": null,
+      "finished_at": "2026-12-30T17:24:40.334425Z",
+      "job_id": "41bc252f-0369-4287-b6a8-e36cd1c5e8de",
+      "message": "Task succeeded",
+      "metadata": {},
+      "page_count": 1,
+      "pdf_url": null,
+      "started_at": "2026-12-30T17:24:19.090604Z",
+      "status": "Succeeded",
+      "total_chunks": 1
+    }
+  },
+  "total_wall_s": 27.648
+}

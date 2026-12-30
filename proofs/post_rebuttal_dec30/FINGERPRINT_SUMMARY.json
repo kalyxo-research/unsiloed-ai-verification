@@ -1,0 +1,106 @@
+{
+  "captured_utc": "2026-12-30T17:25:07.180641Z",
+  "note": "Post-rebuttal live production API verification (Dec 30, 2026, ~5 hours after CEO Aman Mishra's X rebuttal).",
+  "excel_pipeline_live_match": {
+    "job_id": "ab740062-f17f-489a-9530-a665b62f278f",
+    "raw_markdown_fence_leaked": true,
+    "sheet_title_zero_bbox_match": true,
+    "cell_references_match": true,
+    "inline_base64_figure_figcaption_match": true,
+    "picture_content_previews": [
+      "The provided bar chart, which lacks a title, displays revenue data for the first quarter of 2026 (Q1 2026). The vertical axis measures revenue in USD ($K), with a scale ranging from 0 to 600. The chart compares three distinct series, represented by blue, red, ",
+      "```markdown\n# Warehouse Inventory Flow (Q4 2026)\n\nThe image displays a process flow diagram for warehouse inventory, consisting of three sequential stages connected by lines.\n\n### Process Stages\n*   **Inbound Dock:** 14,200 units (Blue box)\n*   **QA Inspection"
+    ]
+  },
+  "parse_config_echo": {
+    "job_id_runA": "41bc252f-0369-4287-b6a8-e36cd1c5e8de",
+    "job_id_runB": "e2679a16-97b2-45de-8bb8-b07bfe7ac43e",
+    "html_dom": true,
+    "Formula": {
+      "content_source": "OCR",
+      "crop_image": "All",
+      "embed_sources": [
+        "Markdown"
+      ],
+      "extended_context": false,
+      "html": "Auto",
+      "markdown": "VLM",
+      "model_id": "luna",
+      "use_table_ocr": false,
+      "vlm": null
+    },
+    "Picture": {
+      "content_source": "OCR",
+      "crop_image": "All",
+      "embed_sources": [
+        "Markdown"
+      ],
+      "extended_context": false,
+      "html": "Auto",
+      "markdown": "VLM",
+      "model_id": "luna",
+      "transcribe_text": false,
+      "vlm": null
+    },
+    "KeyValuePair": {
+      "content_source": "OCR",
+      "crop_image": "All",
+      "cross_check_model_id": "astra",
+      "embed_sources": [
+        "Markdown"
+      ],
+      "extended_context": false,
+      "handwritten_model_id": "table_model_v1",
+      "html": "Auto",
+      "markdown": "VLM",
+      "model_id": "table_model_v1",
+      "printed_model_id": "table_model_v1",
+      "structured": true,
+      "suppress_ocr_confidence": false,
+      "vlm": null
+    },
+    "Table": {
+      "content_source": "OCR",
+      "crop_image": "All",
+      "embed_sources": [
+        "Markdown"
+      ],
+      "extended_context": false,
+      "html": "VLM",
+      "markdown": "Auto",
+      "model_id": "table_model_fast",
+      "use_table_ocr": false,
+      "vlm": null
+    }
+  },
+  "static_pdf_determinism": {
+    "embed_identical": false,
+    "runA_chars": 1220,
+    "runB_chars": 1167,
+    "diff_line_count": 22,
+    "diff_preview": [
+      "--- runA",
+      "+++ runB",
+      "@@ -7,16 +7,14 @@",
+      " | Asia-Pacific  | 6,830         | 98.1%        | 19.2%            |",
+      " # Warehouse Inventory Flow (Q4 2026)",
+      " ",
+      "-The diagram shows a left-to-right warehouse inventory flow:",
+      "+Three connected stages are shown from left to right:",
+      " ",
+      " | Stage | Value |",
+      "-|---|---:|",
+      "+|---|---|",
+      " | Inbound Dock | 14,200 units |",
+      " | QA Inspection | 98.4% pass |",
+      " | Fulfillment | 13,972 shipped |",
+      " ",
+      "-The three stages are connected in sequence.",
+      "-",
+      "-**Footer:** Synthetic Sample Diagram \u00b7 Facility Code WH-402",
+      "+Footer: **Synthetic Sample Diagram \u00b7 Facility Code WH-402**",
+      " [^Figure 1. Quarterly inbound-to-fulfillment workflow metrics at Facility WH-402.]",
+      " Capital expenditures remained within the approved $2.4M annual ceiling. Management expects Q1 2027 volume to stabilize at approximately 31,000 units across all three corridors."
+    ]
+  }
+}

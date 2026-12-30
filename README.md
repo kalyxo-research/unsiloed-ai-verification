@@ -4,7 +4,9 @@ Standalone, zero-dependency Python verification scripts and DigiCert RFC 3161 cr
 
 Every check runs against public endpoints (with DigiCert-sealed archive fallbacks where Unsiloed has removed public evidence) or your own standard Unsiloed developer API key using benign synthetic files and Unsiloed's own CC-BY-4.0 benchmark chart (`A01`). No credentials, private keys, or non-public endpoints are included.
 
-> **Post-Publication Removal Logged (Dec 29, 2026):** Within 38 minutes of publication at `11:00 AM PST` (`19:00 UTC`), Unsiloed removed all seven repositories from public Docker Hub (`hub.docker.com/u/unsiloed`, dropping from 7 public repos / `16,204` combined pulls at `19:08:10Z` to `0` repos / HTTP 404 at `19:38:50Z`). Both the pre-wipe and post-wipe API snapshots are preserved in `proofs/` and independently sealed with DigiCert RFC 3161 timestamps (`Dec 29 19:08:35 2026 GMT` and `Dec 29 19:39:09 2026 GMT`).
+> **Post-Rebuttal Live API Verification (Dec 30, 2026 · 17:25:08 GMT, DigiCert RFC 3161 sealed):** Five hours after CEO Aman Mishra's Dec 30 X reply claiming the public Docker images were not used in production, we re-ran our benign synthetic Excel & static PDF checks against live `prod.visionapi.unsiloed.ai`. Live `POST /parse/excel` (`job_id=ab740062-f17f-489a-9530-a665b62f278f`) **still matched public `excel-pipeline:prod-9b4a681f` 4-for-4**, including leaking the raw unstripped ```` ```markdown ```` fence from `image_handler.py:50`'s Gemini prompt. Live `GET /parse` (`41bc252f` & `e2679a16`) **still echoed `"html_dom": true`, `"model_id": "luna"`, `"cross_check_model_id": "astra"`, and `"markdown": "VLM"`**, and returned two differently worded outputs (`1,220` vs `1,167` chars, `22` diff lines) 2 seconds apart on the exact same static PDF. Full sanitized raw JSON logs & DigiCert `.tsr` proof: [`proofs/post_rebuttal_dec30/`](proofs/post_rebuttal_dec30/).
+>
+> **Post-Publication Removals Logged (Dec 29, 2026):** Within 38 minutes of publication at `11:00 AM PST` (`19:00 UTC`), Unsiloed removed all seven repositories from public Docker Hub (`hub.docker.com/u/unsiloed`, dropping from 7 public repos / `16,204` combined pulls at `19:08:10Z` to `0` repos / HTTP 404 at `19:38:50Z`). Two hours later (`1:07 -> 1:08 PM PST` / `21:08:40Z`), founding engineer Mubashir Shariq also privatized all three model repos on HuggingFace (`huggingface.co/mubashiross`, now `HTTP 401` / `0` public models across all Unsiloed accounts). Every snapshot is preserved in `proofs/` and independently sealed with DigiCert RFC 3161 timestamps.
 
 ---
 
@@ -93,6 +95,8 @@ openssl ts -reply -in proofs/SHA256SUMS.tsr -text
 | `proofs/SHA256SUMS.txt` & `.tsr` & `.ots` | SHA-256 hashes + DigiCert RFC 3161 & OpenTimestamps seals of the Dec 28 live API run |
 | `proofs/alert_20261229_190810Z.json` & `.tsr` | DigiCert-sealed Docker Hub & web snapshot 8 minutes after launch (`7` repos, `16,204` pulls) |
 | `proofs/alert_20261229_193850Z.json` & `.tsr` | DigiCert-sealed Docker Hub & web snapshot 38 minutes after launch (`0` repos — wiped) |
+| `proofs/post_rebuttal_dec30/` | Full sanitized raw JSON logs & DigiCert `.tsr` (`Dec 30 17:25:08 GMT`) from our post-rebuttal live API re-test |
+| `proofs/hf_mubashiross_wiped_20261229_2109Z.json` & `.tsr` | DigiCert-sealed proof of founding engineer `mubashiross` privatizing all 3 HuggingFace repos (`Dec 29 21:08:40 GMT`) |
 | `proofs/chartparse_index_20261229.json` & `.tsr` | DigiCert-sealed HuggingFace `ChartParse-Bench/index.json` (`77,929` GT points) |
 
 Full forensic report: **[https://kalyxo.ai/research/unsiloed-ai](https://kalyxo.ai/research/unsiloed-ai)**
